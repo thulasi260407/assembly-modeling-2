@@ -20,4 +20,5 @@ To create a 3D model of a stepped shaft with a central groove using CATIA 3DEXPE
 ## **Result**
 
 Thus, the given stepped shaft was successfully modelled using CATIA 3DEXPERIENCE.
-![Uploading image.png…]()
+<img width="1600" height="999" alt="58e1794e-2671-4d5e-9f0b-f4ba1623c8b9" src="https://github.com/user-attachments/assets/e709c684-9522-40c0-82e4-b52a3e478238" />
+
